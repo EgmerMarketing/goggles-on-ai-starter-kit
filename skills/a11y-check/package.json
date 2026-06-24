@@ -1,0 +1,15 @@
+{
+  "name": "a11y-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessibility scanner skill for Claude Code (axe-core + Playwright).",
+  "scripts": {
+    "scan": "node scripts/scan.mjs",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "playwright": "^1.49.0"
+  }
+}
