@@ -13,6 +13,7 @@ Brought to you by [Egmer Marketing](https://egmermarketing.com) and the
 | `a11y-check` | Scan any website URL for accessibility (WCAG) problems and get a plain-English report with prioritized fixes. | Ready |
 | `review-reply` | Turn any customer review into 3 ready-to-post reply drafts. Handles 5-star raves and angry 1-star reviews alike. No setup. | Ready |
 | `gmb-audit` | Audit a Google Business Profile against local-ranking factors and get a scored, prioritized fix list. No setup. | Ready |
+| `gmb-posts` | Write a month of ready-to-paste Google Business Profile posts (updates, offers, events) for a local business. No setup. | Ready |
 
 > This kit grows. Star the repo and check back as new skills drop.
 
