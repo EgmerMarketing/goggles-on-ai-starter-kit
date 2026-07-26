@@ -24,7 +24,16 @@ small businesses, published free for the Goggles On AI community by Egmer Market
   document any one-time setup inside the `SKILL.md`.
 * Output for non-technical users: translate raw tool output into plain English,
   lead with the verdict, end with prioritized next steps.
-* Add the new skill to the table in `README.md`.
+* Add the new skill to the org chart table in `README.md`, under a department.
+* **The org chart and BRAND.md.** The kit is framed as departments (desks), not a
+  flat list. `brand-manager` is the foundation skill: it writes `BRAND.md` (voice,
+  customers, rules, facts). Content-producing desks (`marketing-desk`,
+  `front-desk`) require BRAND.md and refuse without it. Utility desks
+  (`website-desk`, `reviews-desk`, `a11y-check`, `gmb-audit`, `gmb-posts`) work
+  without it but use it when present. A new skill must declare which kind it is
+  and follow the same lookup: current folder first, then home folder.
+* No finance or legal skills in this kit, ever. The README points to Anthropic's
+  verified plugins for those.
 
 ## Brand
 * Tagline sign-off: **"Goggles On, Let's Ride!"**
