@@ -15,6 +15,7 @@ for dir in "$SKILLS_SRC"/*/; do
 done
 
 echo
-echo "Done. Open Claude Code and try:  Run an accessibility check on https://example.com"
+echo "Done. First hire: open Claude Code in a folder you'll keep and say:  hire my brand manager"
+echo "Then put a desk to work:  run my marketing desk"
 echo "Some skills have a one-time setup. Check each skill's SKILL.md."
 echo "Goggles On, Let's Ride!"
