@@ -27,7 +27,7 @@ Answer honestly, as a stranger:
 
 If BRAND.md exists, add: **Does the website match the brand?** Same offer, same phone, same area, same voice. Mismatches between BRAND.md and the site are always Fix First material.
 
-For a deeper accessibility pass, the `a11y-check` skill in this kit runs a real scanner. For the Google Business Profile side of visibility, `gmb-audit` covers it. Mention them only when relevant.
+For a deeper accessibility pass, the `a11y-check` skill in this kit runs a real scanner. For the Google Business Profile side of visibility, `gmb-audit` covers it. To find the searches Google already ranks the site for but has no page to answer, `search-gaps` reads a Search Console export. Mention them only when relevant.
 
 ## Step 3: The Report Card
 
