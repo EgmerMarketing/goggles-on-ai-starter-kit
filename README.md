@@ -29,7 +29,7 @@ MARKETING    REVIEWS      FRONT        WEBSITE     FINANCE and
 | Marketing Desk | `marketing-desk`, `gmb-posts` | A week of content in one sitting (social posts, a Google Business Profile post, an email), plus a full month of ready-to-paste GBP posts. |
 | Reviews Desk | `reviews-desk` | Paste in any customer review, get ready-to-post reply drafts. Handles the angry ones with the right temperature. Works with or without BRAND.md. |
 | Front Desk | `front-desk` | Customer follow-ups, appointment reminders, thank-you notes, and win-back messages that sound like you, not like a robot. |
-| Website Desk | `website-desk`, `a11y-check`, `gmb-audit` | A plain-English report card on your homepage, a real accessibility scan, and a scored Google Business Profile audit. |
+| Website Desk | `website-desk`, `a11y-check`, `gmb-audit`, `search-gaps` | A plain-English report card on your homepage, a real accessibility scan, a scored Google Business Profile audit, and the searches Google already ranks you for but you have no page to answer. |
 
 ## Quickstart (60 seconds)
 
